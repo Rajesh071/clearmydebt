@@ -38,7 +38,7 @@ a{color:#087456}
 footer{padding:35px 7%;background:#102e35;color:#d5e8e1}
 footer a{color:#a7f3d0}
 </style>
-<link rel="stylesheet" href="premium.css?v=5">
+<link rel="stylesheet" href="premium.css?v=6">
 
 
 
@@ -51,7 +51,7 @@ footer a{color:#a7f3d0}
 <div>
 <a href="#services">Services</a>
 <a href="#rights">Your Rights</a>
-<a href="#calculator">Calculator</a>
+<a href="#calculator">Calculator</a><a href="#settlement">Settlement</a>
 <a href="#legal">Legal Help</a>
 </div>
 </nav>
@@ -124,6 +124,56 @@ footer a{color:#a7f3d0}
 </div>
 </section>
 
+
+<section id="settlement">
+  <h2>Explore your debt settlement options</h2>
+  <p>Understand potential savings before negotiating
+     with your lender.</p>
+
+  <div class="card settlement-card">
+    <label for="settlementDebt">
+      Total outstanding debt (₹)
+    </label>
+
+    <input id="settlementDebt" type="number"
+      min="0" max="1000000000" value="100000">
+
+    <label for="settlementPercent">
+      Settlement scenario:
+      <span id="percentValue">60</span>%
+    </label>
+
+    <input id="settlementPercent" type="range"
+      min="40" max="100" step="5" value="60">
+
+    <div class="settlement-results">
+      <div>
+        <small>Illustrative amount payable</small>
+        <h2 id="settlementAmount">₹60,000</h2>
+      </div>
+
+      <div>
+        <small>Potential debt reduction</small>
+        <h2 id="settlementSaving">₹40,000</h2>
+      </div>
+    </div>
+
+    <div class="settlement-bar">
+      <div id="settlementProgress"></div>
+    </div>
+
+    <p><small>
+      These are hypothetical scenarios, not lender offers.
+      Actual settlement requires written lender approval.
+      Additional charges and fees are excluded.
+      Settlement may negatively affect your credit history.
+    </small></p>
+
+    <a class="btn" href="#legal">
+      Explore Legal Assistance
+    </a>
+  </div>
+</section>
 <section id="assessment">
 <h2>Prepare your complaint</h2>
 <div class="card">
@@ -252,5 +302,6 @@ get('copyButton').addEventListener('click', async () => {
 });
 </script>
 <script src="slider.js?v=5"></script>
+<script src="settlement.js"></script>
 </body>
 </html>
