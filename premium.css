@@ -436,3 +436,119 @@ h1, h2, h3, h4, .logo {
         padding: 9px 13px;
     }
 }
+
+/* Compact professional hero slider */
+
+.hero {
+    min-height: 380px;
+    padding: 40px 6%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.15;
+    max-width: 800px;
+    margin: 14px auto;
+    letter-spacing: -1.8px;
+}
+
+.hero p {
+    font-size: 15px;
+    max-width: 620px;
+    margin: 0 auto 16px;
+    line-height: 1.6;
+}
+
+.hero .eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.hero .btn {
+    font-size: 13px;
+    padding: 11px 22px;
+    margin: 4px auto;
+    min-width: 170px;
+}
+
+.slide-dots {
+    margin: 16px auto 0;
+    gap: 5px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: 340px;
+        padding: 28px 5%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+        letter-spacing: -1px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+}
+
+/* ClearMyDebt brand identity */
+
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    margin: 0;
+}
+
+.brand-logo img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.brand-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.brand-content .logo {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1.3px;
+    color: #092e30;
+}
+
+.brand-content .logo span {
+    color: #087f5b;
+}
+
+.brand-tagline {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: .2px;
+    color: #64766f;
+    margin-top: 4px;
+}
+
+@media (max-width: 600px) {
+    .brand-logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .brand-content .logo {
+        font-size: 23px;
+    }
+
+    .brand-tagline {
+        font-size: 8px;
+    }
+}
