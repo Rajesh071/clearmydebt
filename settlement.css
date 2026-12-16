@@ -242,13 +242,13 @@
 }
 
 .cmd-ring {
-    --paid: 60%;
+    --reduction: 40%;
     width: 168px;
     aspect-ratio: 1;
     border-radius: 50%;
     background: conic-gradient(
-        #7ee2b8 0 var(--paid),
-        #ffffff22 var(--paid) 100%
+        #7ee2b8 0 var(--reduction),
+        #ffffff22 var(--reduction) 100%
     );
     display: grid;
     place-items: center;

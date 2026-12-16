@@ -20,10 +20,8 @@
         const amount = debt.valueAsNumber;
         const percent = Number(percentage.value);
 
-        const valid =
-            Number.isSafeInteger(amount) &&
-            amount >= 1 &&
-            amount <= 1000000000;
+        const result = window.CMDCalculations.settlement(amount, percent);
+        const valid = result !== null;
 
         get("percentValue").textContent = percent + "%";
 
@@ -33,11 +31,8 @@
 
         debt.setAttribute("aria-invalid", String(!valid));
 
-        const payable = valid
-            ? Math.round(amount * percent / 100)
-            : 0;
-
-        const saving = valid ? amount - payable : 0;
+        const payable = valid ? result.payable : 0;
+        const saving = valid ? result.saving : 0;
 
         const show = value =>
             valid ? currency.format(value) : "—";
@@ -51,8 +46,8 @@
             valid ? (100 - percent) + "%" : "—";
 
         get("settlementRing").style.setProperty(
-            "--paid",
-            valid ? percent + "%" : "0%"
+            "--reduction",
+            valid ? (100 - percent) + "%" : "0%"
         );
 
         presets.forEach(button => {
