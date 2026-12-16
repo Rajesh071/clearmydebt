@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Understand your borrower rights, address loan harassment and plan your debt recovery.">
+<title>ClearMyDebt | Your Debt. Your Rights.</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#f5f8f7;color:#17332f;line-height:1.65}
+nav{background:#fff;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
+.logo{font-size:27px;font-weight:800;letter-spacing:-1px}
+.logo span{color:#168765}
+nav a{color:#17332f;margin:8px;text-decoration:none;font-size:14px}
+.hero{padding:90px 7%;background:linear-gradient(120deg,#102e35,#155e50);color:white}
+.hero h1{font-size:clamp(38px,6vw,72px);line-height:1.12;max-width:850px;margin:20px 0}
+.hero p{max-width:680px;color:#d5e8e1;font-size:19px}
+.eyebrow{font-size:12px;letter-spacing:2px;font-weight:700;color:#91e7c1}
+.btn{display:inline-block;background:#a7f3d0;color:#103c31;padding:14px 24px;border-radius:9px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:15px}
+.secondary{background:white;color:#155e50;margin:8px 0}
+section{padding:55px 7%;max-width:1300px;margin:auto}
+h2{font-size:32px;line-height:1.25;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:white;padding:25px;border:1px solid #dae5e0;border-radius:16px}
+.card h3{margin:12px 0}
+.symbol{font-size:30px}
+.card p{color:#536a63}
+.panel{background:#e5f4ed;border-radius:18px;padding:30px}
+label{display:block;font-weight:600;margin-top:15px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #b9cbc2;border-radius:8px;font:inherit;background:white}
+button{margin-top:18px}
+.result{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:20px}
+small{color:#536a63}
+details{background:white;padding:18px;margin:10px 0;border-radius:10px;border:1px solid #dae5e0}
+summary{cursor:pointer;font-weight:600}
+a{color:#087456}
+footer{padding:35px 7%;background:#102e35;color:#d5e8e1}
+footer a{color:#a7f3d0}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">Clear<span>MyDebt</span></div>
+<div>
+<a href="#services">Services</a>
+<a href="#rights">Your Rights</a>
+<a href="#calculator">Calculator</a>
+<a href="#legal">Legal Help</a>
+</div>
+</nav>
+
+<header class="hero">
+<div class="eyebrow">BORROWER PROTECTION INITIATIVE • INDIA</div>
+<h1>Debt should not cost you your dignity.</h1>
+<p>Facing payday loan harassment, threatening recovery calls or overwhelming debt? Understand your rights and take the first step towards financial recovery.</p>
+<a class="btn" href="#assessment">Start Free Assessment</a>
+<a class="btn secondary" href="#rights">Know Your Rights</a>
+</header>
+
+<main>
+<section id="services">
+<h2>How we can help</h2>
+<div class="grid">
+<div class="card">
+<div class="symbol">🛡️</div>
+<h3>Loan Harassment</h3>
+<p>Understand your options when facing abusive calls, threats or privacy violations.</p>
+<a href="#assessment">Prepare complaint →</a>
+</div>
+<div class="card">
+<div class="symbol">💰</div>
+<h3>Debt Resolution</h3>
+<p>Calculate outstanding debt and understand affordable repayment timelines.</p>
+<a href="#calculator">Calculate debt →</a>
+</div>
+<div class="card">
+<div class="symbol">⚖️</div>
+<h3>Legal Assistance</h3>
+<p>Learn how to obtain independent professional legal support.</p>
+<a href="#legal">Explore legal help →</a>
+</div>
+<div class="card">
+<div class="symbol">📄</div>
+<h3>Complaint Assistance</h3>
+<p>Prepare a written grievance and access official complaint channels.</p>
+<a href="#assessment">Generate draft →</a>
+</div>
+</div>
+</section>
+
+<section id="rights">
+<h2>Know your borrower rights</h2>
+<div class="panel">
+<p>Applicable RBI recovery-agent rules prohibit intimidation, public humiliation, threatening calls and certain intrusive collection practices.</p>
+<p>Covered recovery agents must not call borrowers for overdue loan recovery before 8 AM or after 7 PM under the applicable RBI circular.</p>
+<p>Document incidents and approach your lender's grievance officer. Where eligible, escalate unresolved complaints to RBI.</p>
+<a href="https://www.rbi.org.in/Scripts/FS_Notification.aspx?Id=12378" target="_blank" rel="noopener noreferrer">Read RBI circular</a>
+<br><br>
+<a class="btn" href="https://cms.rbi.org.in/" target="_blank" rel="noopener noreferrer">Official RBI Complaint Portal</a>
+</div>
+</section>
+
+<section id="calculator">
+<h2>Debt repayment calculator</h2>
+<div class="card">
+<form id="debtForm">
+<label for="debt">Total outstanding debt (₹)</label>
+<input type="number" id="debt" min="1" max="1000000000" required placeholder="500000">
+
+<label for="payment">Affordable monthly repayment (₹)</label>
+<input type="number" id="payment" min="1" max="1000000000" required placeholder="50000">
+
+<button class="btn" type="submit">Calculate timeline</button>
+</form>
+<div class="result" id="debtResult" aria-live="polite"></div>
+<small>Illustrative calculation excluding future interest, fees and penalties.</small>
+</div>
+</section>
+
+<section id="assessment">
+<h2>Prepare your complaint</h2>
+<div class="card">
+<p>Generate a private complaint draft for your own use. This form does not submit or store your information.</p>
+
+<form id="complaintForm" autocomplete="off">
+<label for="lender">Lender or loan application name</label>
+<input id="lender" maxlength="150" required placeholder="Lender name">
+
+<label for="issue">Type of concern</label>
+<select id="issue">
+<option>Recovery agent harassment</option>
+<option>Threatening calls or messages</option>
+<option>Excessive charges or penalties</option>
+<option>Cooling-off cancellation dispute</option>
+<option>Incorrect credit bureau reporting</option>
+<option>Loan settlement dispute</option>
+</select>
+
+<label for="description">Describe the issue</label>
+<textarea id="description" rows="5" maxlength="3000" required placeholder="Describe what happened without including account numbers, Aadhaar, PAN or other sensitive information."></textarea>
+
+<button class="btn" type="submit">Generate complaint draft</button>
+</form>
+
+<div class="result" id="complaintResult" aria-live="polite"></div>
+<button class="btn" id="copyButton" hidden>Copy complaint</button>
+</div>
+</section>
+
+<section id="legal">
+<h2>Independent legal assistance</h2>
+<div class="panel">
+<h3>Legal support network — coming soon</h3>
+<p>We are developing an independent legal-assistance network. Lawyer consultations and representation are not yet available through this website.</p>
+<p>For existing legal-aid options, visit the National Legal Services Authority.</p>
+<a class="btn" href="https://nalsa.gov.in/" target="_blank" rel="noopener noreferrer">Explore Legal Aid</a>
+<p>For suspected cybercrime: <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">National Cyber Crime Portal</a>.</p>
+</div>
+</section>
+
+<section id="faq">
+<h2>Frequently asked questions</h2>
+
+<details>
+<summary>Can a recovery agent threaten me?</summary>
+<p>Applicable RBI rules prohibit covered lenders and their agents from using intimidation and harassment during debt collection.</p>
+</details>
+
+<details>
+<summary>Does debt settlement affect my CIBIL score?</summary>
+<p>A settled account may negatively affect your credit history. Review the written settlement terms and credit-reporting implications before agreeing.</p>
+</details>
+
+<details>
+<summary>Can ClearMyDebt cancel my loans?</summary>
+<p>No. We provide educational tools and information. Debt cancellation or settlement depends on applicable law and lender agreements.</p>
+</details>
+
+<details>
+<summary>Is my information collected?</summary>
+<p>Our calculator and complaint generator run locally in your browser. We do not transmit or store their inputs. GitHub Pages may process technical access logs.</p>
+</details>
+</section>
+</main>
+
+<footer>
+<h2>ClearMyDebt</h2>
+<p>Your Debt. Your Rights. Your Freedom.</p>
+<p>An independent public-information initiative.</p>
+<p>Not affiliated with RBI, any bank or government authority. Information is educational and does not constitute individual legal or financial advice. No guaranteed debt waiver or settlement.</p>
+<p>© 2026 ClearMyDebt</p>
+</footer>
+
+<script>
+const get = id => document.getElementById(id);
+const currency = n => n.toLocaleString('en-IN');
+
+get('debtForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const debt = Number(get('debt').value);
+  const payment = Number(get('payment').value);
+  if(debt <= 0 || payment <= 0) return;
+  const months = Math.ceil(debt / payment);
+  get('debtResult').textContent =
+    `Outstanding debt: ₹${currency(debt)}\nMonthly repayment: ₹${currency(payment)}\nEstimated timeline: ${months} month(s), excluding future interest and fees.`;
+});
+
+get('complaintForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const lender = get('lender').value.trim();
+  const issue = get('issue').value;
+  const description = get('description').value.trim();
+
+  get('complaintResult').textContent =
+`To: Grievance Redressal Officer, ${lender}
+
+Subject: Formal grievance regarding ${issue}
+
+Dear Sir/Madam,
+
+I wish to formally raise the following concern:
+
+${description}
+
+I request that you investigate this matter, provide a written response, and ensure that all recovery practices and charges comply with applicable laws and regulatory requirements.
+
+Please acknowledge this grievance and provide a complaint reference number.
+
+I reserve the right to approach the appropriate regulatory or legal authority, where applicable.
+
+Regards,
+[Your Name]`;
+
+  get('copyButton').hidden = false;
+  get('copyButton').textContent = 'Copy complaint';
+});
+
+get('copyButton').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(get('complaintResult').textContent);
+    get('copyButton').textContent = 'Copied successfully';
+  } catch {
+    get('copyButton').textContent = 'Please select and copy the draft manually';
+  }
+});
+</script>
+</body>
+</html>
