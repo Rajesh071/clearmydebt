@@ -15,7 +15,8 @@
 <link rel="stylesheet" href="settlement.css?v=9">
 <link rel="icon" type="image/png" href="assets/images/logo.png">
 <link rel="stylesheet" href="wellness.css?v=1">
-<meta name="theme-color" content="#092e30"><meta property="og:type" content="website"><meta property="og:title" content="ClearMyDebt | Borrower protection and financial recovery"><meta property="og:description" content="Private financial tools, borrower rights and emotional support resources."><meta property="og:url" content="https://rajesh071.github.io/clearmydebt/"><meta property="og:image" content="https://rajesh071.github.io/clearmydebt/assets/images/logo.png"><link rel="canonical" href="https://rajesh071.github.io/clearmydebt/"></head>
+<meta name="theme-color" content="#092e30"><meta property="og:type" content="website"><meta property="og:title" content="ClearMyDebt | Borrower protection and financial recovery"><meta property="og:description" content="Private financial tools, borrower rights and emotional support resources."><meta property="og:url" content="https://rajesh071.github.io/clearmydebt/"><meta property="og:image" content="https://rajesh071.github.io/clearmydebt/assets/images/logo.png"><link rel="canonical" href="https://rajesh071.github.io/clearmydebt/"><link rel="stylesheet" href="css/support.css?v=1">
+</head>
 <body><a class="skip-link" href="#main">Skip to content</a>
 <nav aria-label="Main navigation">
 
@@ -306,9 +307,28 @@
 <p>Our calculator and complaint generator run locally in your browser. We do not transmit or store their inputs. GitHub Pages may process technical access logs.</p>
 </details>
 </section>
+<section id="support" aria-labelledby="supportTitle">
+  <div class="support-card">
+    <div class="support-copy">
+      <span class="support-kicker">OPTIONAL PLATFORM SUPPORT</span>
+      <h2 id="supportTitle">Help keep borrower tools accessible.</h2>
+      <p>ClearMyDebt's educational calculators, complaint drafts and support resources remain free. If you can comfortably afford it, you may voluntarily contribute towards maintaining the platform.</p>
+      <p class="support-note">If you are struggling with debt or essential expenses, please use our free tools instead. Contributions do not change access to help or improve settlement outcomes.</p>
+    </div>
+    <div class="support-checkout">
+      <div class="support-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18m-13 5h3m3 0h2"/></svg></div>
+      <h3>Contribute via UPI</h3>
+      <p>Choose an amount on the authorised provider's payment page. Check the recipient before approving any payment.</p>
+      <p id="supportStatus" class="support-status" role="status">Payments are not yet enabled.</p>
+      <a id="supportPayLink" class="support-pay" target="_blank" rel="noopener noreferrer" hidden>Continue to payment provider ↗</a>
+      <button id="supportDisabled" class="support-pay" disabled type="button">UPI payments coming soon</button>
+      <small>No UPI PIN, OTP or bank details are requested by ClearMyDebt. Not a loan repayment or a fee for legal or medical advice.</small>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer><div class="footer-links"><a href="about.html">About</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="#wellness">Wellness support</a></div>
+<footer><div class="footer-links"><a href="about.html">About</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="#wellness">Wellness support</a><a href="#support">Support the project</a></div>
 <h2>ClearMyDebt</h2>
 <p>Your Debt. Your Rights. Your Freedom.</p>
 <p>An independent public-information initiative.</p>
@@ -319,5 +339,7 @@
 <script src="js/complaint.js?v=2"></script>
 <script src="slider.js?v=12"></script>
 <script src="js/calculations.js?v=2"></script><script src="settlement.js?v=9"></script>
-<script src="js/navigation.js?v=2"></script><script src="js/tools.js?v=2"></script></body>
+<script src="js/navigation.js?v=2"></script><script src="js/tools.js?v=2"></script><script src="js/support-config.js?v=1"></script>
+<script src="js/support.js?v=1"></script>
+</body>
 </html>
