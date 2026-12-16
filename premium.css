@@ -263,3 +263,176 @@ h1, h2, h3, h4, .logo {
         grid-template-columns: 1fr;
     }
 }
+
+/* Premium settlement calculator */
+
+#settlement {
+    max-width: 1050px;
+    margin: auto;
+}
+
+#settlement > h2,
+#settlement > p {
+    text-align: center;
+}
+
+.settlement-card {
+    max-width: 800px;
+    background: #ffffff;
+    border: 1px solid #e0ebe5;
+    border-radius: 28px;
+    padding: 40px;
+    margin: 35px auto;
+    box-shadow: 0 20px 70px rgba(9,46,48,.08);
+}
+
+.settlement-card:hover {
+    transform: none;
+}
+
+.settlement-card label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+#settlementDebt {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    padding: 18px 22px;
+    background: #f5f9f7;
+    border: 1px solid #d9e7df;
+    border-radius: 14px;
+    color: #092e30;
+}
+
+#settlementDebt:focus {
+    outline: 2px solid #087f5b;
+    outline-offset: 2px;
+}
+
+#percentValue {
+    color: #087f5b;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+#settlementPercent {
+    width: 100%;
+    height: 12px;
+    accent-color: #087f5b;
+    margin: 18px 0;
+}
+
+.settlement-results {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: linear-gradient(
+        135deg, #092e30, #145748
+    );
+    border-radius: 22px 22px 0 0;
+    padding: 30px;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.settlement-results > div {
+    background: transparent;
+    padding: 0;
+}
+
+.settlement-results small {
+    color: #c5ded5;
+    font-size: 13px;
+}
+
+.settlement-results h2 {
+    font-size: clamp(26px, 4vw, 40px);
+    font-weight: 800;
+    color: white;
+    margin: 12px 0;
+    letter-spacing: -1.5px;
+    font-variant-numeric: tabular-nums;
+}
+
+#settlementSaving {
+    color: #a7f3d0;
+}
+
+.settlement-bar {
+    background: #1e5148;
+    height: 12px;
+    border-radius: 0;
+    margin: 0;
+}
+
+#settlementProgress {
+    background: #62d6af;
+    border-radius: 0;
+}
+
+.settlement-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.settlement-preset {
+    border: 1px solid #d9e7df;
+    border-radius: 10px;
+    background: white;
+    color: #092e30;
+    padding: 10px 17px;
+    font-weight: 700;
+    margin: 0;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.settlement-preset.active {
+    background: #087f5b;
+    border-color: #087f5b;
+    color: white;
+}
+
+.settlement-preset:hover {
+    border-color: #087f5b;
+}
+
+.settlement-card > p {
+    background: #f4f8f6;
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 22px;
+}
+
+.settlement-card .btn {
+    display: block;
+    background: #087f5b;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+@media(max-width: 600px) {
+    .settlement-card {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .settlement-results {
+        grid-template-columns: 1fr;
+        padding: 24px;
+    }
+
+    #settlementDebt {
+        font-size: 26px;
+    }
+
+    .settlement-preset {
+        padding: 9px 13px;
+    }
+}
