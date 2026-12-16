@@ -41,6 +41,7 @@ slides.forEach((slide, index) => {
     dot.setAttribute("aria-label", `Go to slide ${index + 1}`);
 
     dot.addEventListener("click", () => {
+        if (currentSlide === index) return;
         currentSlide = index;
         renderSlide();
     });
@@ -64,9 +65,15 @@ function renderSlide() {
         dot.setAttribute("aria-pressed", index === currentSlide);
     });
 
-    heading.classList.remove("slide-animate");
-    void heading.offsetWidth;
-    heading.classList.add("slide-animate");
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        [heading, description, eyebrow].forEach(element => {
+            element.getAnimations().forEach(animation => animation.cancel());
+            element.animate(
+                [{ opacity: 0.65 }, { opacity: 1 }],
+                { duration: 220, easing: "ease-out" }
+            );
+        });
+    }
 }
 
 renderSlide();

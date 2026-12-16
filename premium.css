@@ -552,3 +552,62 @@ h1, h2, h3, h4, .logo {
         font-size: 8px;
     }
 }
+
+/* Stable hero slider — prevent layout shifts */
+
+.hero {
+    min-height: 400px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero h1 {
+    width: 100%;
+    max-width: 850px;
+    min-height: 2.3em;
+    display: grid;
+    place-items: center;
+    animation: none;
+}
+
+.hero p {
+    width: 100%;
+    max-width: 650px;
+    min-height: 3.2em;
+}
+
+.hero .eyebrow {
+    min-height: 20px;
+}
+
+.hero .btn {
+    width: 230px;
+    text-align: center;
+    transition: background-color .2s ease;
+}
+
+.hero .btn:hover {
+    transform: none;
+}
+
+.slide-dots {
+    flex-shrink: 0;
+    min-height: 32px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: 380px;
+    }
+
+    .hero h1 {
+        min-height: 3.45em;
+        font-size: 28px;
+    }
+
+    .hero p {
+        min-height: 4.8em;
+    }
+}
