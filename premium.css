@@ -102,3 +102,31 @@ nav {
     scroll-behavior: auto !important;
   }
 }
+
+/* ClearMyDebt Typography */
+
+body {
+    font-family: 'Manrope', 'Avenir Next', Avenir, sans-serif;
+    font-weight: 500;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 800;
+    letter-spacing: -0.035em;
+}
+
+p {
+    font-weight: 400;
+    line-height: 1.75;
+}
+
+button, input, select, textarea {
+    font-family: inherit;
+}
+
+.logo {
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
