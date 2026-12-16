@@ -130,3 +130,21 @@ button, input, select, textarea {
     letter-spacing: -1.5px;
 }
 
+
+@font-face {
+    font-family: 'ManropeLocal';
+    src: url('./assets/fonts/Manrope.ttf') format('truetype');
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+body, button, input, textarea, select {
+    font-family: 'ManropeLocal', 'Avenir Next', sans-serif !important;
+}
+
+h1, h2, h3, h4, .logo {
+    font-family: 'ManropeLocal', sans-serif !important;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+}
