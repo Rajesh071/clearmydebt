@@ -44,6 +44,7 @@ footer a{color:#a7f3d0}
 
 
 
+<link rel="stylesheet" href="settlement.css?v=8">
 </head>
 <body>
 <nav>
@@ -125,53 +126,105 @@ footer a{color:#a7f3d0}
 </section>
 
 
-<section id="settlement">
-  <h2>Explore your debt settlement options</h2>
-  <p>Understand potential savings before negotiating
-     with your lender.</p>
+<section id="settlement" aria-labelledby="settlementTitle">
+  <div class="cmd-intro">
+    <span class="cmd-kicker">FINANCIAL RECOVERY TOOLS</span>
+    <h2 id="settlementTitle">Take control of your debt.</h2>
+    <p>Explore settlement scenarios and make informed decisions.</p>
+  </div>
 
-  <div class="card settlement-card">
-    <label for="settlementDebt">
-      Total outstanding debt (₹)
-    </label>
-
-    <input id="settlementDebt" type="number"
-      min="0" max="1000000000" value="100000">
-
-    <label for="settlementPercent">
-      Settlement scenario:
-      <span id="percentValue">60</span>%
-    </label>
-
-    <input id="settlementPercent" type="range"
-      min="40" max="100" step="5" value="60">
-
-    <div class="settlement-results">
+  <div class="cmd-calculator">
+    <header class="cmd-header">
       <div>
-        <small>Illustrative amount payable</small>
-        <h2 id="settlementAmount">₹60,000</h2>
+        <span class="cmd-kicker">CLEAR MY DEBT</span>
+        <h3>Settlement planner</h3>
+        <p>Plan before you negotiate.</p>
+      </div>
+      <button type="button" id="resetSettlement"
+        class="cmd-reset">Reset</button>
+    </header>
+
+    <div class="cmd-layout">
+      <div class="cmd-inputs">
+        <span class="cmd-step">01 / LOAN DETAILS</span>
+
+        <label for="settlementDebt">Outstanding loan balance</label>
+        <div class="cmd-money-input">
+          <span aria-hidden="true">₹</span>
+          <input id="settlementDebt" type="number"
+            min="1" max="1000000000" step="1"
+            value="100000" inputmode="numeric"
+            aria-describedby="debtHint">
+        </div>
+        <small id="debtHint">Enter your total outstanding balance.</small>
+        <small id="settlementError" role="status"></small>
+
+        <div class="cmd-range-header">
+          <label for="settlementPercent">Payment percentage</label>
+          <strong id="percentValue">60%</strong>
+        </div>
+
+        <input type="range" id="settlementPercent"
+          min="40" max="100" step="5" value="60">
+
+        <div class="cmd-range-labels">
+          <span>40%</span>
+          <span>100%</span>
+        </div>
+
+        <div class="cmd-presets"
+          role="group" aria-label="Settlement scenarios">
+          <button type="button" data-percent="40">40%</button>
+          <button type="button" data-percent="50">50%</button>
+          <button type="button" data-percent="60">60%</button>
+          <button type="button" data-percent="80">80%</button>
+          <button type="button" data-percent="100">100%</button>
+        </div>
+
+        <div class="cmd-privacy">
+          <span>Private by design</span>
+          <small>Calculations run locally in your browser.
+            Your entries are not submitted to us.</small>
+        </div>
       </div>
 
-      <div>
-        <small>Potential debt reduction</small>
-        <h2 id="settlementSaving">₹40,000</h2>
+      <div class="cmd-summary" aria-live="polite">
+        <span class="cmd-step">02 / SETTLEMENT SUMMARY</span>
+
+        <p class="cmd-result-label">Illustrative amount payable</p>
+        <div id="settlementAmount" class="cmd-amount">₹60,000</div>
+
+        <div class="cmd-ring" id="settlementRing">
+          <div class="cmd-ring-inner">
+            <strong id="reductionPercent">40%</strong>
+            <span>Reduction</span>
+          </div>
+        </div>
+
+        <div class="cmd-breakdown">
+          <div>
+            <span>Original outstanding</span>
+            <strong id="originalDebt">₹1,00,000</strong>
+          </div>
+          <div>
+            <span>Potential reduction</span>
+            <strong id="settlementSaving">₹40,000</strong>
+          </div>
+          <div>
+            <span>Illustrative payment</span>
+            <strong id="finalPayment">₹60,000</strong>
+          </div>
+        </div>
       </div>
     </div>
 
-    <div class="settlement-bar">
-      <div id="settlementProgress"></div>
+    <div class="cmd-footer">
+      <p>These are hypothetical scenarios, not predicted lender
+        offers. Actual settlement requires written lender approval
+        and may affect your credit history. Additional fees and
+        future interest are excluded.</p>
+      <a href="#legal" class="cmd-action">Explore legal resources →</a>
     </div>
-
-    <p><small>
-      These are hypothetical scenarios, not lender offers.
-      Actual settlement requires written lender approval.
-      Additional charges and fees are excluded.
-      Settlement may negatively affect your credit history.
-    </small></p>
-
-    <a class="btn" href="#legal">
-      Explore Legal Assistance
-    </a>
   </div>
 </section>
 <section id="assessment">
@@ -302,6 +355,6 @@ get('copyButton').addEventListener('click', async () => {
 });
 </script>
 <script src="slider.js?v=5"></script>
-<script src="settlement.js?v=7"></script>
+<script src="settlement.js?v=8"></script>
 </body>
 </html>
