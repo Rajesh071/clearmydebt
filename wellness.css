@@ -1,0 +1,165 @@
+
+#wellness {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 65px 5%;
+    scroll-margin-top: 100px;
+}
+
+.wellness-hero {
+    background: linear-gradient(135deg, #e6f4ed, #f5faf7);
+    border: 1px solid #dcece3;
+    border-radius: 24px;
+    padding: 45px;
+    text-align: center;
+}
+
+.wellness-kicker {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #087f5b;
+}
+
+.wellness-hero h2 {
+    max-width: 780px;
+    font-size: clamp(28px, 4vw, 44px);
+    color: #092e30;
+    margin: 18px auto;
+    line-height: 1.2;
+}
+
+.wellness-hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #536b63;
+}
+
+.wellness-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.wellness-card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 1px solid #e1e9e5;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 8px 25px #092e3008;
+    transition: transform .2s ease;
+}
+
+.wellness-card:hover {
+    transform: translateY(-4px);
+}
+
+.wellness-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background: #e6f4ed;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 800;
+    color: #087f5b;
+}
+
+.wellness-card h3 {
+    font-size: 18px;
+    color: #092e30;
+    margin: 18px 0 8px;
+}
+
+.wellness-card p {
+    color: #64766f;
+    font-size: 13px;
+}
+
+.wellness-card a {
+    margin-top: auto;
+    padding-top: 12px;
+    color: #087f5b;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.wellness-support {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: linear-gradient(135deg, #092e30, #145748);
+    border-radius: 20px;
+    padding: 35px;
+    color: white;
+    margin-top: 24px;
+}
+
+.wellness-support span {
+    color: #a7f3d0;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.wellness-support h3 {
+    font-size: 44px;
+    margin: 8px 0;
+}
+
+.wellness-support p {
+    color: #d2e8df;
+    font-size: 14px;
+    margin: 0;
+}
+
+.wellness-call {
+    background: #a7f3d0;
+    color: #092e30;
+    padding: 14px 24px;
+    border-radius: 10px;
+    font-weight: 800;
+    text-decoration: none;
+    text-align: center;
+}
+
+.wellness-disclaimer {
+    padding: 15px 5px;
+    font-size: 12px;
+    color: #64766f;
+}
+
+@media (max-width: 1000px) {
+    .wellness-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .wellness-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wellness-hero {
+        padding: 28px 20px;
+    }
+
+    .wellness-support {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 25px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wellness-card {
+        transition: none;
+    }
+}
