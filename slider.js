@@ -28,46 +28,45 @@ const description = hero.querySelector("p");
 const eyebrow = hero.querySelector(".eyebrow");
 const cta = hero.querySelector(".btn");
 
+
 let currentSlide = 0;
 
 const controls = document.createElement("div");
-controls.className = "slide-controls";
-controls.innerHTML = `
-  <button type="button" id="prevSlide"
-    aria-label="Previous slide">←</button>
-  <span class="slide-count" id="slideCount"
-    aria-live="polite">01 / 03</span>
-  <button type="button" id="nextSlide"
-    aria-label="Next slide">→</button>
-`;
+controls.className = "slide-dots";
+
+slides.forEach((slide, index) => {
+    const dot = document.createElement("button");
+    dot.type = "button";
+    dot.className = "slide-dot";
+    dot.setAttribute("aria-label", `Go to slide ${index + 1}`);
+
+    dot.addEventListener("click", () => {
+        currentSlide = index;
+        renderSlide();
+    });
+
+    controls.appendChild(dot);
+});
 
 hero.appendChild(controls);
 
 function renderSlide() {
-  const slide = slides[currentSlide];
-  eyebrow.textContent = slide.label;
-  heading.textContent = slide.title;
-  description.textContent = slide.description;
-  cta.textContent = slide.button;
-  cta.href = slide.link;
+    const slide = slides[currentSlide];
 
-  document.getElementById("slideCount").textContent =
-    String(currentSlide + 1).padStart(2, "0") + " / 03";
+    eyebrow.textContent = slide.label;
+    heading.textContent = slide.title;
+    description.textContent = slide.description;
+    cta.textContent = slide.button;
+    cta.href = slide.link;
 
-  heading.classList.remove("slide-animate");
-  void heading.offsetWidth;
-  heading.classList.add("slide-animate");
+    controls.querySelectorAll(".slide-dot").forEach((dot, index) => {
+        dot.classList.toggle("active", index === currentSlide);
+        dot.setAttribute("aria-pressed", index === currentSlide);
+    });
+
+    heading.classList.remove("slide-animate");
+    void heading.offsetWidth;
+    heading.classList.add("slide-animate");
 }
-
-document.getElementById("nextSlide").onclick = () => {
-  currentSlide = (currentSlide + 1) % slides.length;
-  renderSlide();
-};
-
-document.getElementById("prevSlide").onclick = () => {
-  currentSlide =
-    (currentSlide - 1 + slides.length) % slides.length;
-  renderSlide();
-};
 
 renderSlide();

@@ -148,3 +148,51 @@ h1, h2, h3, h4, .logo {
     font-weight: 800;
     letter-spacing: -0.04em;
 }
+
+/* Minimal slider pagination */
+
+.slide-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 32px auto 0;
+}
+
+.slide-dot {
+    position: relative;
+    width: 28px;
+    height: 32px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.slide-dot::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 9px;
+    height: 9px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.35);
+    transition: width 0.3s ease, background 0.3s ease;
+}
+
+.slide-dot.active::after {
+    width: 26px;
+    background: #a7f3d0;
+}
+
+.slide-dot:hover::after {
+    background: #a7f3d0;
+}
+
+.slide-dot:focus-visible {
+    outline: 2px solid #a7f3d0;
+    border-radius: 8px;
+}
