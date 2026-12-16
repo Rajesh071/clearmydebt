@@ -1,25 +1,20 @@
 # ClearMyDebt
 
-Your Debt. Your Rights. Your Freedom.
-
-An independent Indian borrower-protection
-and debt-awareness initiative.
+Independent borrower-protection and debt-awareness prototype for India.
 
 ## Features
-- Payday loan harassment awareness
-- Debt repayment calculator
-- Complaint draft generator
-- RBI grievance resources
-- Legal aid resources
-- Responsive website
+- Responsive navigation and four manual hero slides
+- Six service cards; legal and mental wellness resources
+- Debt repayment, multi-loan tracker, settlement and short-term loan cost calculators
+- Cooling-off deadline checker (not legal eligibility determination)
+- Complaint generator, copy, text download and print-to-PDF
+- About, privacy and terms pages
 
-## Privacy
-All calculator and complaint inputs are processed
-locally in the browser.
+## Local development
+Run `python3 -m http.server 8080` and open http://localhost:8080.
 
-## Development
-python3 -m http.server 8000
+## Tests
+Run `node --test tests/calculations.test.cjs` with Node 20 or later.
 
-## Disclaimer
-Educational information only. No guaranteed
-debt settlement or legal representation.
+## Privacy and limitations
+Inputs stay in browser memory. No backend or paid consultations. Educational estimates only; no guaranteed settlement, legal representation, diagnosis or emergency care. Confirm official regulatory information and obtain qualified professional advice before launch of additional services.
